@@ -50,7 +50,12 @@ export const Route = createFileRoute("/")({
       { name: "twitter:description", content: "Premium food exploration in Penumur, Chittoor. Pizza, burgers, fried chicken & more." },
       { name: "twitter:image", content: heroPizza },
     ],
-    links: [{ rel: "canonical", href: "/" }],
+      links: [
+        { rel: "canonical", href: "/" },
+         { rel: "icon", href: "/favicon.png" }
+
+
+      ],
     scripts: [
       {
         type: "application/ld+json",
