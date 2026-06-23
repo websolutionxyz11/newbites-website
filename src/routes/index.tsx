@@ -6,7 +6,7 @@ import {
 } from "lucide-react";
 import { AmbientBackground } from "@/components/newbites/AmbientBackground";
 import { ConfettiHost, fireConfetti } from "@/components/newbites/Confetti";
-import { ScratchCardPopup } from "@/components/newbites/ScratchCard";
+// import { ScratchCardPopup } from "@/components/newbites/ScratchCard";
 import { Gallery } from "@/components/newbites/Gallery";
 import { SteamLines } from "@/components/newbites/SteamLines";
 import { TiltCard } from "@/components/newbites/TiltCard";
@@ -1047,7 +1047,7 @@ function SubNav() {
   };
 
   return (
-    <div className="sticky top-[64px] z-40 bg-brand-black/85 backdrop-blur-lg border-b border-border">
+    <div className="sticky top-[64px] z-40  flex items-center bg-brand-black/85 backdrop-blur-lg border-b border-border">
       <div className="container mx-auto px-4">
         {/* Row 1 — nav */}
         <div className="relative">
@@ -1076,9 +1076,11 @@ function SubNav() {
               <motion.button key={c.label} onClick={() => goCategory(c)}
                 whileHover={{ scale: 1.06 }} whileTap={{ scale: 0.92 }}
                 className="shrink-0 flex flex-col items-center gap-1.5 group">
-                <span className="h-14 w-14 sm:h-16 sm:w-16 rounded-full bg-brand-yellow text-brand-black grid place-items-center text-2xl sm:text-3xl shadow-[var(--shadow-glow-yellow)] group-hover:shadow-[0_10px_30px_-5px_oklch(0.86_0.18_92/0.7)] transition-shadow">
-                  {c.emoji}
-                </span>
+                <span className="h-10 w-10 sm:h-12 sm:w-12 rounded-full bg-brand-yellow text-brand-black 
+grid place-items-center text-lg sm:text-xl shadow-md 
+group-hover:shadow-lg transition-shadow duration-300">
+  {c.emoji}
+</span>
                 <span className="text-[11px] sm:text-xs font-bold uppercase tracking-wider whitespace-nowrap">{c.label}</span>
               </motion.button>
             ))}
@@ -1198,7 +1200,7 @@ function Home() {
       </main>
       <Footer />
       <DetailModal item={openItem} onClose={() => setOpenItem(null)} />
-      <ScratchCardPopup />
+      {/* <ScratchCardPopup /> */}
       <AdsPopup />
       <BackToTop />
       <ConfettiHost />

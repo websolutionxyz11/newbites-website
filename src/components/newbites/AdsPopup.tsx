@@ -62,13 +62,11 @@ export function AdsPopup() {
                 <X className="h-4 w-4" />
               </button>
 
-              <motion.div
-                animate={{ rotate: [0, -8, 8, 0] }}
-                transition={{ duration: 2.2, repeat: Infinity }}
-                className="mx-auto mb-3 inline-flex items-center gap-2 rounded-full bg-brand-yellow/15 border border-brand-yellow/40 px-3 py-1 text-xs font-bold uppercase tracking-widest text-brand-yellow"
-              >
-                <Sparkles className="h-3.5 w-3.5" /> Limited Time
-              </motion.div>
+              <div
+  className="mx-auto mb-3 inline-flex items-center gap-2 rounded-full bg-brand-yellow/15 border border-brand-yellow/40 px-3 py-1 text-xs font-bold uppercase tracking-widest text-brand-yellow"
+>
+  <Sparkles className="h-3.5 w-3.5" /> Limited Time
+</div>
 
               <h3 className="font-display text-3xl sm:text-4xl tracking-wide leading-tight">
                 <span className="text-brand-yellow">Hot Combo</span>{" "}
